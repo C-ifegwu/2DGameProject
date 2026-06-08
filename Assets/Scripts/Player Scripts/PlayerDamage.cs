@@ -73,7 +73,7 @@ public class PlayerDamage : MonoBehaviour {
 
     IEnumerator RestartGame() {
         yield return new WaitForSecondsRealtime(2f);
-        SceneManager.LoadScene ("GameScene-ALU"); 
+        SceneManager.LoadScene ("Startscene"); 
     }
 
     private void OnDisable() {
